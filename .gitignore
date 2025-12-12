@@ -1,0 +1,24 @@
+# Ignore all data files (so large CSVs don't go to GitHub)
+data/
+*.csv
+*.db
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment folders
+env/
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
